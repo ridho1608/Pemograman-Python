@@ -1,0 +1,21 @@
+Data awal: 305 baris, 5 kolom
+Data bersih: 300 baris
+
+Statistik deskriptif:
+              Gaji  Masa_Kerja  Skor_Kinerja  Jam_Lembur
+count       300.00      300.00        300.00      300.00
+mean   10116338.90        9.60         80.27       19.49
+std     2339698.17        5.57          9.86       11.22
+min     1896832.00        1.00         44.30        0.00
+25%     8335924.50        5.00         74.18       10.00
+50%    10171407.00        9.00         80.55       19.00
+75%    11576753.50       15.00         86.95       29.00
+max    19631829.00       19.00        107.60       39.00
+
+Rata-rata per departemen:
+                   Gaji  Masa_Kerja  Skor_Kinerja  Jam_Lembur
+Departemen
+IT          10064836.31        8.34         81.12       20.28
+Keuangan    10057032.96       10.75         81.47       18.18
+Pemasaran    9978721.90       10.26         80.63       20.46
+SDM         10362974.90        9.10         78.02       18.88
